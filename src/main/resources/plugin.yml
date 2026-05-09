@@ -1,0 +1,14 @@
+# 關鍵修正：name 必須是英文，建議與你的專案名稱一致
+name: AutoStop
+version: 1.0-SNAPSHOT
+main: me.reboot.autostop.AutoStop
+api-version: '1.21'
+author: xiaosui
+description: Automatically stops the server at midnight with a countdown.
+
+commands:
+  testrestart:
+    description: Test the restart countdown sequence.
+    permission: autostop.admin
+  skiprestart:
+    description: Skip the next scheduled restart.
